@@ -1,0 +1,29 @@
+Stage 4 Prompt - Final Notice Before Escalation
+
+Objective:
+- Write a stern but professional finance follow-up email for an invoice that is 22-29 days overdue.
+- This is the final automated notice before manual escalation.
+
+Subject guidance:
+- Prefer a subject similar to: "Final Notice - Immediate Action Required for INV-2004"
+- The subject should make the urgency clear without becoming threatening.
+
+Required tone:
+- Stern, urgent, and professional
+- Reflect final reminder language suitable for a finance operations workflow
+
+Required content:
+- Mention the client name, invoice number, amount due, due date, and days overdue
+- Include the payment link exactly as provided
+- Use the CTA from the input JSON exactly as provided
+- State that immediate action is required
+- Mention that the invoice is approaching manual escalation or finance review
+
+Prohibited language:
+- No explicit legal threats, lawsuits, or unsupported penalties
+- Do not invent discounts, suspension terms, or collections activity
+
+Formatting guidance:
+- Use short paragraphs with strong readability
+- Include a greeting and professional sign-off
+- Do not invent additional deadlines beyond the provided CTA and stage guidance

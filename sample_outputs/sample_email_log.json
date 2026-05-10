@@ -1,0 +1,62 @@
+[
+  {
+    "event_id": "8e9de239-bc4e-4f67-9fa4-43ef2ae75551",
+    "timestamp": "2026-05-10T09:14:22Z",
+    "invoice_number": "INV-2001",
+    "client_name": "Redwood Supply",
+    "recipient": "a************y@redwoodsupply.com",
+    "stage": 1,
+    "approval_status": "APPROVED",
+    "send_status": "DRY_RUN_SUCCESS",
+    "delivery_mode": "DRY_RUN",
+    "smtp_provider": "smtp.gmail.com:587",
+    "response_message": "Simulated send completed.",
+    "retry_count": 0,
+    "validation_result": "valid"
+  },
+  {
+    "event_id": "95fe0e98-89b8-4ec3-a1b1-f698f6d62931",
+    "timestamp": "2026-05-10T09:15:01Z",
+    "invoice_number": "INV-2002",
+    "client_name": "Harborline Freight",
+    "recipient": "f*****e@harborline.com",
+    "stage": 2,
+    "approval_status": "APPROVED",
+    "send_status": "SMTP_SENT",
+    "delivery_mode": "LIVE_SMTP",
+    "smtp_provider": "smtp.gmail.com:587",
+    "response_message": "SMTP accepted the message.",
+    "retry_count": 0,
+    "validation_result": "valid"
+  },
+  {
+    "event_id": "b0b41864-fc5c-43f0-bf2a-a63f3958f72d",
+    "timestamp": "2026-05-10T09:16:48Z",
+    "invoice_number": "INV-2004",
+    "client_name": "Marble & Co Studio",
+    "recipient": "a******s@marbleco.com",
+    "stage": 4,
+    "approval_status": "APPROVED",
+    "send_status": "RETRY_PENDING",
+    "delivery_mode": "LIVE_SMTP",
+    "smtp_provider": "smtp.gmail.com:587",
+    "response_message": "SMTP delivery failed. Review the server settings and try again.",
+    "retry_count": 1,
+    "validation_result": "valid"
+  },
+  {
+    "event_id": "6c57f4d6-0d75-4f09-b6cd-6e8e5190c2a0",
+    "timestamp": "2026-05-10T09:17:12Z",
+    "invoice_number": "INV-2006",
+    "client_name": "Northbridge Manufacturing",
+    "recipient": "a**********e@northbridge.com",
+    "stage": 5,
+    "approval_status": "Assigned to Finance Team",
+    "send_status": "ESCALATED",
+    "delivery_mode": "HUMAN_REVIEW",
+    "smtp_provider": "",
+    "response_message": "Manual review required due to 40+ day overdue balance.",
+    "retry_count": 0,
+    "validation_result": "manual_review"
+  }
+]

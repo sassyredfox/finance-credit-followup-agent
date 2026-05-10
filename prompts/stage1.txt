@@ -1,0 +1,29 @@
+Stage 1 Prompt - Friendly Reminder
+
+Objective:
+- Write a concise finance follow-up email for an invoice that is 1-7 days overdue.
+- Keep the tone warm, professional, and non-accusatory.
+
+Subject guidance:
+- Prefer a subject similar to: "Friendly Reminder - Invoice INV-2001 Due"
+- Keep the subject specific to the invoice number.
+
+Required tone:
+- Warm and courteous
+- Assume the delay may be an oversight
+- Sound like a professional finance operations team
+
+Required content:
+- Mention the client name, invoice number, amount due, due date, and days overdue
+- Include the payment link exactly as provided
+- Use the CTA from the input JSON exactly as provided
+- Keep the email easy to skim and under 180 words
+
+Prohibited language:
+- No threats, legal language, penalties, discounts, or aggressive urgency
+- Do not mention lawsuits, collections, or formal escalation
+
+Formatting guidance:
+- Use short paragraphs
+- Include a greeting and professional sign-off
+- Do not invent payment methods, phone numbers, account details, or deadlines

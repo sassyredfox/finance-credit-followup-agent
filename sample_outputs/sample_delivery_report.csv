@@ -1,0 +1,6 @@
+invoice_number,client_name,stage,days_overdue,approval_status,send_status,delivery_mode,retry_count,quality_score,confidence_label,response_message
+INV-2001,Redwood Supply,1,4,APPROVED,DRY_RUN_SUCCESS,DRY_RUN,0,96,High Confidence,Simulated send completed.
+INV-2002,Harborline Freight,2,11,APPROVED,SMTP_SENT,LIVE_SMTP,0,94,High Confidence,SMTP accepted the message.
+INV-2003,Orion Health Labs,3,20,REJECTED,REJECTED,AI_GENERATION,0,68,Needs Review,Missing 48-hour response language in an earlier draft.
+INV-2004,Marble & Co Studio,4,27,APPROVED,RETRY_PENDING,LIVE_SMTP,1,88,High Confidence,Transient SMTP timeout; queued for retry.
+INV-2007,Solstice Partners,2,8,APPROVED,SMTP_SENT,LIVE_SMTP,0,92,High Confidence,SMTP accepted the message.

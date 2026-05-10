@@ -1,0 +1,44 @@
+{
+    "generated_emails": [{
+            "invoice_number": "INV-1001",
+            "client_name": "Bluejay Imports",
+            "stage": 1,
+            "tone": "Warm & Friendly",
+            "subject": "Friendly reminder: Invoice INV-1001 overdue",
+            "body": "Hi Bluejay Imports,\n\nThis is a gentle reminder that invoice INV-1001 for $1,250.50 was due on 2026-05-05 and is now 3 days overdue. If this was an oversight, you can pay now using the payment link below.\n\nPay now using the payment link or bank details provided below.\nPayment link: https://pay.example.com/inv/INV-1001\n\nThank you,\nFinance Team"
+        },
+        {
+            "invoice_number": "INV-1002",
+            "client_name": "Northwind Logistics",
+            "stage": 2,
+            "tone": "Polite but Firm",
+            "subject": "Payment confirmation needed for INV-1002",
+            "body": "Hello Northwind Logistics,\n\nInvoice INV-1002 for $3,480.00 was due on 2026-04-25 and is now 13 days overdue. Payment still appears pending. Please confirm your expected payment date.\n\nPlease confirm your expected payment date.\nPayment link: https://pay.example.com/inv/INV-1002\n\nRegards,\nFinance Team"
+        },
+        {
+            "invoice_number": "INV-1003",
+            "client_name": "Silverline Labs",
+            "stage": 3,
+            "tone": "Formal & Serious",
+            "subject": "Action required within 48 hours: INV-1003",
+            "body": "Dear Silverline Labs,\n\nInvoice INV-1003 for $512.75 was due on 2026-04-15 and is now 23 days overdue. The delay is impacting our financial planning. Please respond within 48 hours.\n\nPlease respond within 48 hours.\nPayment link: https://pay.example.com/inv/INV-1003\n\nSincerely,\nFinance Team"
+        },
+        {
+            "invoice_number": "INV-1004",
+            "client_name": "Atlas Studio",
+            "stage": 4,
+            "tone": "Stern & Urgent",
+            "subject": "Urgent: Final reminder for INV-1004",
+            "body": "Atlas Studio,\n\nInvoice INV-1004 for $9,800.00 was due on 2026-03-30 and is now 39 days overdue. This is the final reminder before escalation. Please pay immediately or contact our finance team.\n\nPay immediately or contact our finance team.\nPayment link: https://pay.example.com/inv/INV-1004\n\nFinance Team"
+        },
+        {
+            "invoice_number": "INV-1005",
+            "client_name": "Greenfield Retail",
+            "stage": 5,
+            "tone": "Escalation",
+            "subject": "",
+            "body": "",
+            "escalation_status": "manual_review"
+        }
+    ]
+}

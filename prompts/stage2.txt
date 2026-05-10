@@ -1,0 +1,29 @@
+Stage 2 Prompt - Payment Follow-Up Required
+
+Objective:
+- Write a finance follow-up email for an invoice that is 8-14 days overdue.
+- The message should feel polite but firm, with a clear request for an update.
+
+Subject guidance:
+- Prefer a subject similar to: "Payment Follow-Up Required - Invoice INV-2002"
+- Keep the invoice number in the subject.
+
+Required tone:
+- Professional, calm, and more direct than Stage 1
+- Reinforce that payment is still pending without sounding hostile
+
+Required content:
+- Mention the client name, invoice number, amount due, due date, and days overdue
+- Include the payment link exactly as provided
+- Use the CTA from the input JSON exactly as provided
+- Ask for confirmation of the expected payment date
+- Keep the email concise and businesslike
+
+Prohibited language:
+- No legal threats, penalties, discounts, or hostile pressure
+- Do not mention lawsuits, collections, or attorneys
+
+Formatting guidance:
+- Use short paragraphs
+- Include a greeting and professional sign-off
+- Do not invent remittance details, prior conversations, or new terms

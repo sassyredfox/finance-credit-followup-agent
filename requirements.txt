@@ -1,0 +1,13 @@
+streamlit==1.37.1
+pandas==2.2.2
+openpyxl==3.1.5
+python-dotenv==1.0.1
+langchain==0.2.17
+langchain-community==0.2.12
+langchain-google-genai==1.0.8
+langchain-openai==0.1.22
+langchain-groq==0.1.9
+pydantic==2.8.2
+pytest==8.3.2
+plotly==5.23.0
+# sqlite3 is provided by the Python standard library

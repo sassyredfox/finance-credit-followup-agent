@@ -1,0 +1,29 @@
+Stage 3 Prompt - Important Outstanding Invoice Notice
+
+Objective:
+- Write a formal finance follow-up email for an invoice that is 15-21 days overdue.
+- The message should clearly communicate business impact and request a timely response.
+
+Subject guidance:
+- Prefer a subject similar to: "Important: Outstanding Invoice INV-2003"
+- Keep the subject precise and professional.
+
+Required tone:
+- Formal and serious
+- Respectful, but clearly escalated compared with Stage 2
+
+Required content:
+- Mention the client name, invoice number, amount due, due date, and days overdue
+- Include the payment link exactly as provided
+- Use the CTA from the input JSON exactly as provided
+- State that a response is required within 48 hours
+- Mention that the delay is affecting internal planning or reconciliation
+
+Prohibited language:
+- No legal threats, penalties, or hostile wording
+- Do not mention lawsuits, collections, or attorneys
+
+Formatting guidance:
+- Use short, readable paragraphs
+- Include a greeting and professional sign-off
+- Do not invent contractual terms, penalties, or unsupported consequences

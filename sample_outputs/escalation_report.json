@@ -1,0 +1,13 @@
+{
+    "generated_at": "2026-05-08T09:10:00Z",
+    "escalations": [{
+        "invoice_number": "INV-1005",
+        "client_name": "Greenfield Retail",
+        "amount_due": 2100.0,
+        "due_date": "2026-03-20",
+        "days_overdue": 49,
+        "stage": 5,
+        "assigned_team": "Finance Manager",
+        "status": "manual_review"
+    }]
+}

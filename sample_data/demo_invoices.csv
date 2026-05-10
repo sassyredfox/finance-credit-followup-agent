@@ -1,0 +1,9 @@
+invoice_number,client_name,amount_due,due_date,contact_email,followup_count,payment_link
+INV-2001,Redwood Supply,780.50,2026-05-06,sassyredfoxtsk@gmail.com,0,https://pay.example.com/inv/INV-2001
+INV-2002,Harborline Freight,1480.00,2026-04-28,sassyredfoxtsk@gmail.com,1,https://pay.example.com/inv/INV-2002
+INV-2003,Orion Health Labs,5120.00,2026-04-19,sassyredfoxtsk@gmail.com,2,https://pay.example.com/inv/INV-2003
+INV-2004,Marble & Co Studio,2350.25,2026-04-12,sassyredfoxtsk@gmail.com,2,https://pay.example.com/inv/INV-2004
+INV-2005,Seabright Retail,995.00,2026-03-25,sassyredfoxtsk@gmail.com,3,https://pay.example.com/inv/INV-2005
+INV-2006,Northbridge Manufacturing,12450.00,2026-03-30,sassyredfoxtsk@gmail.com,4,https://pay.example.com/inv/INV-2006
+INV-2007,Solstice Partners,620.75,2026-05-01,sassyredfoxtsk@gmail.com,0,https://pay.example.com/inv/INV-2007
+INV-2008,Juniper Digital,4100.00,2026-05-20,sassyredfoxtsk@gmail.com,0,https://pay.example.com/inv/INV-2008

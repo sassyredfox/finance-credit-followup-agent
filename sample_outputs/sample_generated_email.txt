@@ -1,0 +1,14 @@
+Subject: Payment Follow-Up Required - Invoice INV-2002
+
+Dear Harborline Freight,
+
+I am writing to follow up on invoice INV-2002, which is now 11 days overdue. The outstanding balance of $1,480.00 was due on Apr 28, 2026 and remains open in our records.
+
+Please review the payment link below and confirm your expected payment date.
+
+Payment link: https://pay.example.com/inv/INV-2002
+
+Please confirm your expected payment date.
+
+Best regards,
+Accounts Receivable
