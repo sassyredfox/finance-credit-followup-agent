@@ -339,20 +339,7 @@ The app also surfaces demo-safety banners when:
 - dry-run is active
 - live SMTP is enabled without a whitelist
 
-## Demo Workflow
 
-An evaluator should be able to complete the end-to-end flow without touching internal code:
-
-1. Clone the repository.
-2. Install dependencies.
-3. Add LLM keys to `.env`.
-4. Start Streamlit.
-5. Use the **Load sample data** button in `Upload Center`, or load `sample_data/demo_invoices.csv` directly.
-6. Review `Invoice Analysis`.
-7. Generate drafts in `AI Email Preview`.
-8. Approve a subset of emails.
-9. Simulate SMTP sending in dry-run mode.
-10. Review `Delivery Center`, `Audit Logs`, and sample exports.
 
 ## Sample Outputs And ScreenShots
 
