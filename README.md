@@ -83,6 +83,9 @@ The app preserves a modular pipeline instead of hiding business logic inside the
 - [agents/audit_agent.py](agents/audit_agent.py): SQLite and JSONL audit logging; validates records via `EmailLogModel`
 - [agents/escalation_agent.py](agents/escalation_agent.py): stage 5 routing; converts DataFrame rows to typed `EscalationMetadata`
 
+![Architecture](docs/diagrams/system_architecture.png)
+
+
 ### Domain Models
 
 All domain types are Pydantic v2 models defined in [models/](models/):
